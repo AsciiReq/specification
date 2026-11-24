@@ -15,6 +15,7 @@ but are expected as tier tools.
 
 == Example
 
+// SPDX-License-Identifier: CC-BY-4.0
 AsciiReq syntax:
 
 [source, asciidoc]
