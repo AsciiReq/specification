@@ -307,6 +307,7 @@ The following data definitions help writing this specification
 in a more formal way.
 
 
+// SPDX-License-Identifier: CC-BY-4.0
 [#data-document]
 === AsciiReq document
 
@@ -341,6 +342,8 @@ as of <<ASCIIREQ-VERSIONING-1100>>.
 --
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#data-items]
 === AsciiReq items
 
@@ -383,6 +386,8 @@ ASCIIREQ-REF:: _AsciiReq foreign reference_
 --
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#data-item-parts]
 === AsciiReq item parts
 
@@ -431,6 +436,8 @@ part of the <<ASCIIREQ-COMPOUND-CONTENT>>.
 --
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#data-attributes]
 === Common attributes
 
@@ -443,6 +450,8 @@ as of <<ASCIIREQ-VERSIONING-1120>>.
 --
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#data-cross-references]
 === AsciiReq cross references
 
@@ -461,6 +470,7 @@ ASCIIREQ-CROSS-REFERENCE:: _AsciiReq item cross reference_
 Cross reference to an <<ASCIIREQ-ANCHOR>>
 as of <<ASCIIREQ-XREF-0910>>.
 --
+
 
 
 
