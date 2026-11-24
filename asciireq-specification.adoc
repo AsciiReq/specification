@@ -70,6 +70,7 @@ The following example shows the format in action:
 [example]
 .Introduction example
 ====
+// SPDX-License-Identifier: CC-BY-4.0
 AsciiReq syntax:
 
 [source, asciidoc]
