@@ -1661,6 +1661,8 @@ See https://semver.org/spec/v2.0.0.html.
 [appendix]
 == Tables
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#tables-requirements]
 === Requirements
 
@@ -1907,6 +1909,8 @@ a|
 |===
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#tables-requirements-by-actors]
 === Requirements by actors
 
@@ -2132,4 +2136,5 @@ h|Version
 |0.1
 
 |===
+
 
