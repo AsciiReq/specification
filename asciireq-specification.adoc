@@ -9,6 +9,7 @@
 // Inspired from https://github.com/orgs/community/discussions/106933#discussioncomment-14246791
 :MERMAID: source, mermaid
 
+
 // SPDX-License-Identifier: CC-BY-4.0
 [#about]
 == About this document
@@ -236,6 +237,8 @@ for the understanding of the capitalized keywords
 
 AsciiReq versions follow <<SEMVER>> rules.
 
+
+
 // SPDX-License-Identifier: CC-BY-4.0
 [#actors]
 == Actors
@@ -280,6 +283,8 @@ Examples:
 * Git platforms, such as link:https://github.com/[GitHub]
 * ...
 --
+
+
 
 // SPDX-License-Identifier: CC-BY-4.0
 [#data]
@@ -443,6 +448,8 @@ ASCIIREQ-CROSS-REFERENCE:: _AsciiReq item cross reference_
 Cross reference to an <<ASCIIREQ-ANCHOR>>
 as of <<ASCIIREQ-XREF-0910>>.
 --
+
+
 
 // SPDX-License-Identifier: CC-BY-4.0
 [#requirements]
@@ -1514,6 +1521,8 @@ Shall be specified
 in a future version of AsciiReq
 (see issue link:https://github.com/AsciiReq/specification/issues/3[#3]).
 
+
+
 // SPDX-License-Identifier: CC-BY-4.0
 [#references]
 [appendix]
@@ -1590,6 +1599,8 @@ SEMVER:: _Semantic Versioning 2.0.0_
 --
 See https://semver.org/spec/v2.0.0.html.
 --
+
+
 
 // SPDX-License-Identifier: CC-BY-4.0
 [#tables]
@@ -2067,3 +2078,4 @@ h|Version
 |0.1
 
 |===
+

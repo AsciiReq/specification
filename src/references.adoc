@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: CC-BY-4.0
 [#references]
 [appendix]
-== References
+= References
 
 [#ASCIIDOC, reftext="ASCIIDOC", .req-ref]
 ASCIIDOC:: _AsciiDoc_
