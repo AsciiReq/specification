@@ -1,0 +1,137 @@
+// SPDX-License-Identifier: CC-BY-4.0
+= AsciiReq - Requirements with AsciiDoc
+:toc:
+
+
+== Purpose
+
+This project specifies a format based on
+link:https://docs.asciidoctor.org/asciidoc/latest/[AsciiDoc]
+to write requirements compatible for requirement management.
+
+Requirement management tools are not part of this repository,
+but are expected as tier tools.
+
+
+== Example
+
+AsciiReq syntax:
+
+[source, asciidoc]
+----
+[#REQ-010, reftext="REQ-010", .req]
+REQ-010:: _Requirement title_
++
+--
+Text defining the requirement body.
+
+The requirement body may contain several paragraphs.
+
+It may also use regular AsciiDoc formatting syntax
+(such as lists, tables, admonitions, ...)
+--
++
+* *Version:* 1.0
+* *Refers:*
+** UPPER-REQ-100 - 1.2
+*** Coverage justification.
+----
+
+Regular AsciiDoc rendering:
+
+****
+[#REQ-010, reftext="REQ-010", .req]
+REQ-010:: _Requirement title_
++
+--
+Text defining the requirement body.
+
+The requirement body may contain several paragraphs.
+
+It may also use regular AsciiDoc formatting syntax
+(such as lists, tables, admonitions, ...)
+--
++
+* *Version:* 1.0
+* *Refers:*
+** UPPER-REQ-100 - 1.2
+*** Coverage justification.
+****
+
+[NOTE]
+====
+Syntax originally inspired
+from the link:https://github.com/hpenne/asciireqs[AsciiReqs] (with a final 's') Python project
+by link:https://github.com/hpenne[hpenne].
+====
+
+
+== Motivation
+
+One major interest of defining a specification format
+based upon a plain text technology
+such as link:https://docs.asciidoctor.org/asciidoc/latest/[AsciiDoc]
+is that it makes it compatible with source code management tools
+like link:https://git-scm.com/[git].
+Doing so, lots of aspects become easier:
+
+* modification history,
+* collaborative working,
+* branches,
+* versioning,
+* ...
+
+Furthermore,
+link:https://mermaid.js.org/intro/[Mermaid] diagrams,
+being a plain text technology as well,
+integrate naturally with AsciiDoc,
+which makes great sense when writing specifications.
+
+Using link:https://docs.asciidoctor.org/asciidoc/latest/[AsciiDoc]
+instead of link:https://daringfireball.net/projects/markdown/syntax[Markdown]
+is motivated by the fact that AsciiDoc comes with a couple of native key features
+which make it easier to write and maintain large technical documentations:
+
+* automatic link:https://docs.asciidoctor.org/asciidoc/latest/toc/[table of content],
+* automatic link:https://docs.asciidoctor.org/asciidoc/latest/sections/numbers/[section numbers]
+* link:https://docs.asciidoctor.org/asciidoc/latest/directives/include/[includes]
+  which make it possible to split a large document,
+* better link:https://docs.asciidoctor.org/asciidoc/latest/tables/build-a-basic-table/[table] management in smaller lines,
+* better link:https://docs.asciidoctor.org/asciidoc/latest/macros/xref/[cross-reference] support,
+* ...
+
+
+== Full specification
+
+See the link:./asciireq-specification.adoc[full specification]
+written in AsciiReq itself.
+
+
+== License
+
+AsciiReq projects are dual-licensed,
+because they contain two kinds of artifacts.
+See the link:https://github.com/AsciiReq/licensing[AsciiReq licensing] project
+for details.
+
+[cols="2,2,2,1", options="header"]
+|===
+| Artifacts | License | License file | SPDX identifier
+
+a| Specification documents (`.adoc` files, e.g. the AsciiReq specification)
+a| link:https://creativecommons.org/licenses/by/4.0/[CC BY 4.0]
+a| link:./LICENSES/CC-BY-4.0.txt[CC-BY-4.0.txt]
+| `CC-BY-4.0`
+
+a| Code and scripts (e.g. the publish scripts)
+a| link:https://opensource.org/license/mit[MIT]
+a| link:./LICENSES/MIT.txt[MIT.txt]
+| `MIT`
+|===
+
+[quote]
+____
+link:https://github.com/AsciiReq[AsciiReq] © 2026
+by link:https://github.com/alxroyer[alxroyer]
+is licensed under link:https://creativecommons.org/licenses/by/4.0/[CC BY 4.0].
+____
