@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: CC-BY-4.0
+[#license]
+= License
+
+AsciiReq © 2026
+by link:https://github.com/alxroyer[alxroyer]
+is licensed under
+link:https://creativecommons.org/licenses/by/4.0/[CC BY 4.0].
+
+The full license text is available in
+link:./LICENSES/CC-BY-4.0.txt[LICENSES/CC-BY-4.0.txt].

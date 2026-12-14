@@ -1,0 +1,66 @@
+// SPDX-License-Identifier: CC-BY-4.0
+= AsciiReq - Requirements with AsciiDoc
+:toc:
+
+
+[#purpose]
+== Purpose
+
+This project specifies a format based on
+link:https://docs.asciidoctor.org/asciidoc/latest/[AsciiDoc]
+to write requirements compatible for requirement management.
+
+Requirement management tools are not part of this repository,
+but are expected as tier tools.
+
+
+[#example]
+== Example
+
+include::examples/introduction.adoc[]
+
+[NOTE]
+====
+Syntax originally inspired
+from the link:https://github.com/hpenne/asciireqs[AsciiReqs] (with a final 's') Python project
+by link:https://github.com/hpenne[hpenne].
+====
+
+
+include::about/motivation.adoc[leveloffset=+1]
+
+[#full-specification]
+== Full specification
+
+See the link:./asciireq-specification.adoc[full specification]
+written in AsciiReq itself.
+
+
+== License
+
+AsciiReq projects are dual-licensed,
+because they contain two kinds of artifacts.
+See the link:https://github.com/AsciiReq/licensing[AsciiReq licensing] project
+for details.
+
+[cols="2,2,2,1", options="header"]
+|===
+| Artifacts | License | License file | SPDX identifier
+
+a| Specification documents (`.adoc` files, e.g. the AsciiReq specification)
+a| link:https://creativecommons.org/licenses/by/4.0/[CC BY 4.0]
+a| link:./LICENSES/CC-BY-4.0.txt[CC-BY-4.0.txt]
+| `CC-BY-4.0`
+
+a| Code and scripts (e.g. the publish scripts)
+a| link:https://opensource.org/license/mit[MIT]
+a| link:./LICENSES/MIT.txt[MIT.txt]
+| `MIT`
+|===
+
+[quote]
+____
+link:https://github.com/AsciiReq[AsciiReq] © 2026
+by link:https://github.com/alxroyer[alxroyer]
+is licensed under link:https://creativecommons.org/licenses/by/4.0/[CC BY 4.0].
+____
