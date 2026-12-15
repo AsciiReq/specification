@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: CC-BY-4.0
 = AsciiReq specification version 0.1
 :asciireq-version: https://github.com/AsciiReq/specification/blob/0.1/asciireq-specification.adoc
-:revnumber: 0.1.0
-:revdate: 2026-11-23
+:revnumber: 0.1.1
+:revdate: 2026-11-26
 :sectnums:
 :toc:
 :toclevels: 5
@@ -15,9 +15,12 @@ ifndef::env-github[]
 endif::[]
 
 
+// SPDX-License-Identifier: CC-BY-4.0
 [#about]
 == About this document
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#document-identification]
 === Identification
 
@@ -40,6 +43,8 @@ https://github.com/AsciiReq/specification/blob/{revnumber}/asciireq-specificatio
 |===
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#license]
 === License
 
@@ -52,6 +57,8 @@ The full license text is available in
 link:./LICENSES/CC-BY-4.0.txt[LICENSES/CC-BY-4.0.txt].
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#purpose]
 === Purpose
 
@@ -68,6 +75,7 @@ The following example shows the format in action:
 [example]
 .Introduction example
 ====
+// SPDX-License-Identifier: CC-BY-4.0
 AsciiReq syntax:
 
 [source, asciidoc]
@@ -146,6 +154,8 @@ deactivate ASCIIREQ-DOCUMENT
 ....
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#motivation]
 === Motivation
 
@@ -182,6 +192,8 @@ which make it easier to write and maintain large technical documentations:
 * ...
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#conventions]
 === Conventions
 
@@ -236,12 +248,17 @@ for the understanding of the capitalized keywords
 "REQUIRED", "RECOMMENDED", and "OPTIONAL".
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#asciireq-versions]
 === AsciiReq versions
 
 AsciiReq versions follow <<SEMVER>> rules.
 
 
+
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#actors]
 == Actors
 
@@ -287,6 +304,8 @@ Examples:
 --
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#data]
 == Data
 
@@ -294,6 +313,7 @@ The following data definitions help writing this specification
 in a more formal way.
 
 
+// SPDX-License-Identifier: CC-BY-4.0
 [#data-document]
 === AsciiReq document
 
@@ -328,6 +348,8 @@ as of <<ASCIIREQ-VERSIONING-1100>>.
 --
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#data-items]
 === AsciiReq items
 
@@ -370,6 +392,8 @@ ASCIIREQ-REF:: _AsciiReq foreign reference_
 --
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#data-item-parts]
 === AsciiReq item parts
 
@@ -418,6 +442,8 @@ part of the <<ASCIIREQ-COMPOUND-CONTENT>>.
 --
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#data-attributes]
 === Common attributes
 
@@ -430,6 +456,8 @@ as of <<ASCIIREQ-VERSIONING-1120>>.
 --
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#data-cross-references]
 === AsciiReq cross references
 
@@ -450,15 +478,21 @@ as of <<ASCIIREQ-XREF-0910>>.
 --
 
 
+
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#requirements]
 == Requirements
 
 The requirements defining the AsciiReq format are listed below.
 
 
+// SPDX-License-Identifier: CC-BY-4.0
 [#asciireq-document]
 === AsciiReq document
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#asciireq-document-extension]
 ==== File extension
 
@@ -503,6 +537,8 @@ MUST process the <<ASCIIDOC>> include directives.
 Let's formally identify an AsciiReq document as <<ASCIIREQ-DOCUMENT>>.
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#asciireq-document-header]
 ==== Document header
 
@@ -633,9 +669,14 @@ See:
 * <<ASCIIREQ-DOCUMENT-VERSION>>
 
 
+
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#asciireq-items]
 === AsciiReq items
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#general-syntax]
 ==== General AsciiDoc syntax
 
@@ -701,6 +742,8 @@ MUST be used to ensure the continuation of the _description_.
 Let's formally identify the compound content of an AsciiReq item as <<ASCIIREQ-COMPOUND-CONTENT>>.
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#identifier]
 ==== Identifier
 
@@ -777,6 +820,8 @@ in an <<ASCIIREQ-DOCUMENT>>.
 ** <<ASCIIREQ-WRITER>>
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#title]
 ==== Title
 
@@ -926,6 +971,8 @@ to parse the <<ASCIIREQ-TITLE>>.
 ** <<ASCIIREQ-READER>>
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#body]
 ==== Body
 
@@ -956,6 +1003,8 @@ write it freely with several paragraphs,
 and use any AsciiDoc formatting (lists, tables, admonitions, ...).
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#attributes]
 ==== Attributes
 
@@ -1077,6 +1126,9 @@ below the justified items.
 ** <<ASCIIREQ-READER>>
 
 
+
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#justifications]
 === Justifications
 
@@ -1105,6 +1157,8 @@ may also be attached with <<ASCIIREQ-ATTRIBUTE>>s
 (see <<ASCIIREQ-TRACEABILITY-1000>> for instance).
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#cross-references]
 === Cross references
 
@@ -1205,6 +1259,8 @@ Still, it creates a pitfall, and errors can be made, but it is assumed.
 ====
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#traceability]
 === Traceability
 
@@ -1293,6 +1349,8 @@ Nevertheless:
   in case other sets of <<ASCIIREQ-REF>> coverage are added in the future.
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#versioning]
 === Requirement versioning
 
@@ -1510,6 +1568,8 @@ of the foreign <<ASCIIREQ-REQUIREMENT>>.
 See the <<introduction-example, introduction example>>.
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#scenario-specification]
 === Scenario specification
 
@@ -1520,6 +1580,9 @@ in a future version of AsciiReq
 (see issue link:https://github.com/AsciiReq/specification/issues/3[#3]).
 
 
+
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#references]
 [appendix]
 == References
@@ -1597,16 +1660,20 @@ See https://semver.org/spec/v2.0.0.html.
 --
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#tables]
 [appendix]
 == Tables
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#tables-requirements]
 === Requirements
 
 [cols="1,3,1,2"]
 |===
-4+h|Requirement
+4+h|Requirements
 
 h|Identifier
 h|Title
@@ -1847,6 +1914,8 @@ a|
 |===
 
 
+
+// SPDX-License-Identifier: CC-BY-4.0
 [#tables-requirements-by-actors]
 === Requirements by actors
 
@@ -2072,3 +2141,5 @@ h|Version
 |0.1
 
 |===
+
+

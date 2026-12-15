@@ -1,0 +1,12 @@
+{
+  "name": "asciireq-publish",
+  "private": true,
+  "description": "AsciiReq - Requirements with AsciiDoc",
+  "license": "MIT",
+  "scripts": {
+    "publish": "node asciireq-publish.js"
+  },
+  "devDependencies": {
+    "asciidoctor": "^3.0.0"
+  }
+}
