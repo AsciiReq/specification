@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: CC-BY-4.0
 = AsciiReq specification version 0.1
 :asciireq-version: https://github.com/AsciiReq/specification/blob/0.1/asciireq-specification.adoc
-:revnumber: 0.1.1
-:revdate: TODO
+:revnumber: (resolved from the VERSION.yml file when published)
+:revdate: (resolved from current date when published)
 :sectnums:
 :toc:
 :toclevels: 5

@@ -7,6 +7,7 @@ const asciidoctor = require('asciidoctor')();
 
 const rootDir = path.resolve(__dirname, '..', '..');
 const srcDir = path.join(rootDir, 'src');
+const versionFile = path.join(rootDir, 'VERSION.yml');
 const publishedFiles = [
   'README.adoc',
   'asciireq-specification.adoc',
@@ -167,7 +168,74 @@ function resolveAsciiReqReferences(content, references) {
   });
 }
 
+/**
+ * Reads the AsciiReq specification version from the `VERSION.yml` file at the
+ * repository root: the single source of truth for the document version, the
+ * `src/` files keeping only a placeholder line for it. The file is a minimal
+ * YAML document whose root is a plain scalar string (the version), a format
+ * which supports comments, so that it can carry the project
+ * `SPDX-License-Identifier` as a heading comment (as of the AsciiReq
+ * licensing) without breaking the tooling. Only that scalar is read here,
+ * with a dedicated comment-stripping scan (mirroring YAML plain scalar
+ * folding), so that no YAML parser dependency is needed for this one-value
+ * file.
+ *
+ * @returns {string} the trimmed version, e.g. `0.1.1`
+ * @throws {Error} if the version value is missing
+ */
+function loadVersion() {
+  const content = fs.readFileSync(versionFile, 'utf8');
+  const version = content
+    .split('\n')
+    .filter((line) => !/^\s*#/.test(line))
+    .join(' ')
+    .trim();
+  if (!version) {
+    throw new Error(`No version value found in ${versionFile}`);
+  }
+  return version;
+}
+
+/**
+ * Returns the current date in ISO `YYYY-MM-DD` format, used as the `:revdate:`
+ * value of the published documents.
+ *
+ * @returns {string} the current date
+ */
+function currentDate() {
+  return new Date().toISOString().slice(0, 10);
+}
+
+/**
+ * Resolves in place the `:revnumber:` / `:revdate:` placeholders of the given
+ * content: `:revnumber:` with the version read from the `VERSION.yml` file, and
+ * `:revdate:` with the current date. The placeholders stay in the `src/` files
+ * (e.g. `:revnumber: (resolved from the VERSION.yml file when published)` — the
+ * whole line is replaced along with the value), so nothing extra leaks into
+ * the published file, which keeps the original header layout and always
+ * carries the current version and date.
+ *
+ * @param {string} content - the resolved AsciiDoc content with the placeholders
+ * @param {string} version - the version read from the `VERSION.yml` file
+ * @param {string} revdate - the current date, in ISO `YYYY-MM-DD` format
+ * @returns {string} the content with the placeholders resolved
+ * @throws {Error} if the `:revnumber:` or `:revdate:` placeholder is missing
+ */
+function applyRevisionInfo(content, version, revdate) {
+  const withRevnumber = content.replace(/^:revnumber:.*$/m, `:revnumber: ${version}`);
+  if (withRevnumber === content) {
+    throw new Error('No :revnumber: placeholder found in the document header');
+  }
+  const resolved = withRevnumber.replace(/^:revdate:.*$/m, `:revdate: ${revdate}`);
+  if (resolved === withRevnumber) {
+    throw new Error('No :revdate: placeholder found in the document header');
+  }
+  return resolved;
+}
+
 const references = loadReferences();
+const version = loadVersion();
+const revdate = currentDate();
 
 for (const fileName of publishedFiles) {
   let content = resolveIncludes(fileName);
@@ -176,6 +244,16 @@ for (const fileName of publishedFiles) {
   if (fileName === 'README.adoc') {
     content = resolveAsciiReqReferences(content, references);
   }
+  // Resolve the revision placeholders only in documents that declare them in
+  // their header (asciireq-specification.adoc); README.adoc has none.
+  const stamped = /^:(?:revnumber|revdate):/m.test(content);
+  if (stamped) {
+    content = applyRevisionInfo(content, version, revdate);
+  }
   fs.writeFileSync(path.join(rootDir, fileName), content);
-  console.log(`published ${fileName}`);
+  console.log(
+    stamped
+      ? `published ${fileName} (version ${version}, date ${revdate})`
+      : `published ${fileName}`
+  );
 }
